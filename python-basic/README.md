@@ -1,40 +1,15 @@
-\# <PROJECT\_NAME>
+# Bookstore Chatbot
 
+## Brief Description
+A starter project for an AI-powered bookstore chatbot. This repo sets up basic Git workflow, a placeholder chatbot module, and automated tests with pytest.
 
+## Team Members
+- Shane Cayo
 
-One-liner: what this project does.
+## Initial Goals
+- Set up a clean Git repo with a develop branch workflow.
+- Create a placeholder chatbot greeting function.
+- Add automated tests using pytest.
+- Prepare CI using Azure DevOps pipelines triggered by pushes to `develop`.
 
-
-
-\## Quickstart
-
-
-
-\### 1) Create + activate a virtual environment
-
-
-
-```bash
-
-python -m venv .venv
-
-\# Windows (PowerShell):
-
-.venv\\Scripts\\Activate.ps1
-
-\# Windows (cmd):
-
-.venv\\Scripts\\activate.bat
-
-\# macOS/Linux:
-
-source .venv/bin/activate
-
-
-
-\# Install dependencies
-
-python -m pip install --upgrade pip
-
-pip install -r requirements.txt
 
