@@ -1,0 +1,17 @@
+# ---- Core tooling ----
+pip
+setuptools
+wheel
+
+# ---- Testing ----
+pytest
+
+# ---- Linting / formatting ----
+ruff
+black
+
+# ---- Typing ----
+mypy
+
+# ---- Environment variables ----
+python-dotenv
